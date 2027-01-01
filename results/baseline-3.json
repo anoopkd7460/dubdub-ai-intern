@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##CHARGES",
+    "##R######",
+    "R#I#C##L#",
+    "EXCHANGE#",
+    "V#K#R##T#",
+    "I#E#DARTS",
+    "E#T####E#",
+    "W######R#",
+    "#TARIFFS#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CHARGES",
+      "clue": "Amounts billed for a service (BT's 10,000 phone boxes)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31",
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CRICKET",
+      "clue": "Sport with wickets and overs (India's media rights)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31",
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "REVIEW",
+      "clue": "Critic's assessment of a work (Minnie Driver in The Day)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31",
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "CARD",
+      "clue": "Referee's coloured warning (Tyrone Mings at Aston Villa)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31",
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "LETTERS",
+      "clue": "Written messages sent by post (Kubrick and Full Metal Jacket)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31",
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "EXCHANGE",
+      "clue": "Mutual handover of prisoners (Ukraine at New Year)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+        "published_date": "2026-12-31",
+        "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "DARTS",
+      "clue": "Game of throwing at a numbered board (Beau Greaves)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+        "published_date": "2026-12-31",
+        "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "TARIFFS",
+      "clue": "Taxes on imports (Canada's car exports)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+        "published_date": "2026-12-31",
+        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "4D",
+          "guess": "LETTERS"
+        },
+        {
+          "word": "5A",
+          "guess": "EXCHANGE"
+        },
+        {
+          "word": "3D",
+          "guess": "CARD"
+        },
+        {
+          "word": "2D",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "7A",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "1D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "1A",
+          "guess": "CHARGES"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "4D",
+          "guess": "LETTERS"
+        },
+        {
+          "word": "5A",
+          "guess": "EXCHANGE"
+        },
+        {
+          "word": "7A",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "3D",
+          "guess": "CARD"
+        },
+        {
+          "word": "1A",
+          "guess": "CHARGES"
+        },
+        {
+          "word": "1D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "2D",
+          "guess": "REVIEW"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "4D",
+          "guess": "LETTERS"
+        },
+        {
+          "word": "7A",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "5A",
+          "guess": "EXCHANGE"
+        },
+        {
+          "word": "2D",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "3D",
+          "guess": "CARD"
+        },
+        {
+          "word": "1A",
+          "guess": "CHARGES"
+        },
+        {
+          "word": "1D",
+          "guess": "CRICKET"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    }
+  ]
+}

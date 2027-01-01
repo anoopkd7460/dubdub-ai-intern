@@ -1,0 +1,41 @@
+[
+  {
+    "date": "2026-12-29",
+    "initial": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 8
+    },
+    "trained": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "initial": {
+      "sports_fan": 7,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 6
+    },
+    "trained": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "initial": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "trained": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    }
+  }
+]

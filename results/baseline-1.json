@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "###TEST##",
+    "######R##",
+    "#####DATA",
+    "####S#D##",
+    "##TITLE##",
+    "#C##R####",
+    "#O#FILMS#",
+    "#D##K####",
+    "REVIEW###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "TEST",
+      "clue": "International cricket match lasting up to five days (Steve Smith in Australia)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/29/australia-new-zealand-third-test-boxing-day-four-report",
+        "published_date": "2026-12-29",
+        "title": "Dogged Steve Smith helps Australia retain hope heading into final day of third NZ Test"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TRADE",
+      "clue": "Exchange of players (Warriors and Wizards)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29",
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "DATA",
+      "clue": "Information stored by a computer (Anthropic's AI test)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+        "published_date": "2026-12-29",
+        "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "STRIKE",
+      "clue": "Military blow against a target (Polymarket and Cuba)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+        "published_date": "2026-12-29",
+        "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TITLE",
+      "clue": "Championship won by the best side (Steph Curry and Anthony Davis)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29",
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "CODE",
+      "clue": "Instructions written for a computer (Google's Gemini)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "published_date": "2026-12-29",
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "FILMS",
+      "clue": "Movies on the big screen (The 2027 watchlist)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29",
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "REVIEW",
+      "clue": "Critic's assessment of a work (Rhys Ifans and Laura Linney)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+        "published_date": "2026-12-29",
+        "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "CODE"
+        },
+        {
+          "word": "4D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "8A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "5A",
+          "guess": "TITLE"
+        },
+        {
+          "word": "2D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "FILMS"
+        },
+        {
+          "word": "3A",
+          "guess": "FACT"
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "CODE"
+        },
+        {
+          "word": "4D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "8A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "5A",
+          "guess": "TITLE"
+        },
+        {
+          "word": "2D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "CODE"
+        },
+        {
+          "word": "4D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "8A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "5A",
+          "guess": "TITLE"
+        },
+        {
+          "word": "2D",
+          "guess": "TRADE"
+        },
+        {
+          "word": "3A",
+          "guess": "DATA"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "FILMS"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    }
+  ]
+}

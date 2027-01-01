@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "########E",
+    "##L#D###C",
+    "##E#RATES",
+    "C#T#O#A#T",
+    "A#T#N#R#A",
+    "R#E#E#I#S",
+    "DARTS#F#Y",
+    "##S###F##",
+    "####MUSIC"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ECSTASY",
+      "clue": "Intense joy (Philip Glass)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31",
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "LETTERS",
+      "clue": "Written messages sent by post (Kubrick and Full Metal Jacket)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31",
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "DRONES",
+      "clue": "Fliers (Ukraine at New Year)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+        "published_date": "2026-12-31",
+        "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "RATES",
+      "clue": "Levels (FTSE 100)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+        "published_date": "2026-12-31",
+        "title": "FTSE 100 ends the year 10% up despite war and rising interest rates"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "TARIFFS",
+      "clue": "Taxes on imports (Canada's car exports)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+        "published_date": "2026-12-31",
+        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CARD",
+      "clue": "Referee's coloured warning (Tyrone Mings at Aston Villa)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31",
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DARTS",
+      "clue": "Game of throwing at a numbered board (Beau Greaves)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+        "published_date": "2026-12-31",
+        "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "MUSIC",
+      "clue": "Organised sound (Artists to watch in 2027)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+        "published_date": "2026-12-31",
+        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "LETTERS"
+        },
+        {
+          "word": "6D",
+          "guess": "CARD"
+        },
+        {
+          "word": "5D",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "3D",
+          "guess": "BEGINS"
+        },
+        {
+          "word": "4A",
+          "guess": "RATES"
+        },
+        {
+          "word": "1D",
+          "guess": "ECSTASY"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "LETTERS"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "5D",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "3D",
+          "guess": "BEGINS"
+        },
+        {
+          "word": "4A",
+          "guess": "RATES"
+        },
+        {
+          "word": "1D",
+          "guess": "DESPITE"
+        },
+        {
+          "word": "6D",
+          "guess": "CARD"
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "LETTERS"
+        },
+        {
+          "word": "5D",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "4A",
+          "guess": "RATES"
+        },
+        {
+          "word": "3D",
+          "guess": "DRONES"
+        },
+        {
+          "word": "1D",
+          "guess": "ECSTASY"
+        },
+        {
+          "word": "6D",
+          "guess": "CARD"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

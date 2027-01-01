@@ -16,7 +16,7 @@ The first command runs all five learning rounds, freezes the learned model, then
 | File | Contents |
 | --- | --- |
 | `final/final-1.json` through `final/final-3.json` | December 29–31, 2026 with all three play traces |
-| `improvement_log.json` | Five rounds, scores, attempted words, clue mix and weight changes |
+| `improvement_log.json` | Five rounds, scores, attempt counts, clue mix and weight changes |
 | `results/round-*.json` | Training puzzles and attempts for December 24–28 |
 | `results/baseline-*.json` | Original creator on the three evaluation dates |
 | `results/comparison.json` | Paired results for the initial and trained creators |
@@ -24,7 +24,7 @@ The first command runs all five learning rounds, freezes the learned model, then
 
 ## Data and clue writing
 
-The eight dated snapshots contain Guardian headlines, article links, publication dates, topics, body word counts and a WordNet index. The article date comes from the publisher's `article:published_time` in UTC. Each word carries its own source. The snapshots cover 361 stories. The news reader tokenises each full article and keeps its word counts so the experiment can run without network access. The counts preserve vocabulary and frequency while discarding sentence order.
+The eight compressed snapshots in `news/` contain Guardian headlines, article links, publication dates, topics, body word counts and a WordNet index. The article date comes from the publisher's `article:published_time` in UTC. Each word carries its own source. The snapshots cover 361 stories. The news reader tokenises each full article and keeps its word counts so the experiment can run without network access. The counts preserve vocabulary and frequency while discarding sentence order.
 
 I wrote the reusable two-level definitions in `lexicon.txt` and short subject labels for selected stories before the experiment. The creator looks for a matching word in the day's headline or a repeated word in a labelled article. It uses the label as context, falling back to a masked headline. The generator filters out answer leaks and avoids repeated sources and simple plural variants. A subject label gives context to both the reader and the clue. It can make story retrieval easier than it would be for a human.
 

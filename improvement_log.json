@@ -1,0 +1,187 @@
+[
+  {
+    "round": 1,
+    "date": "2026-12-24",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "specific_clues": 8,
+    "attempts": 24,
+    "weight_changes": {
+      "clear": 0.9042,
+      "competing": 0.2409,
+      "crossings": 0.037,
+      "interest": -0.0249,
+      "length": -0.0679,
+      "reader_current_affairs": 0.0145,
+      "reader_entertainment": -0.0104,
+      "reader_sports": 0.0828,
+      "specific": 0.0869,
+      "uncertain": 0.7247,
+      "unseen": -0.0329
+    },
+    "weights": {
+      "clear": 0.9042,
+      "competing": 0.2409,
+      "crossings": 0.037,
+      "interest": -0.0249,
+      "length": -0.0679,
+      "reader_current_affairs": 0.0145,
+      "reader_entertainment": -0.0104,
+      "reader_sports": 0.0828,
+      "specific": 0.0869,
+      "uncertain": 0.7247,
+      "unseen": -0.0329
+    }
+  },
+  {
+    "round": 2,
+    "date": "2026-12-25",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "specific_clues": 8,
+    "attempts": 48,
+    "weight_changes": {
+      "clear": 0.0182,
+      "competing": 0.0163,
+      "crossings": -0.0003,
+      "interest": 0.0476,
+      "length": 0.0539,
+      "reader_current_affairs": 0.008,
+      "reader_entertainment": -0.029,
+      "reader_sports": -0.0246,
+      "specific": -0.0456,
+      "uncertain": -0.0864,
+      "unseen": 0.0063
+    },
+    "weights": {
+      "clear": 0.9223,
+      "competing": 0.2571,
+      "crossings": 0.0366,
+      "interest": 0.0227,
+      "length": -0.014,
+      "reader_current_affairs": 0.0225,
+      "reader_entertainment": -0.0395,
+      "reader_sports": 0.0583,
+      "specific": 0.0412,
+      "uncertain": 0.6383,
+      "unseen": -0.0266
+    }
+  },
+  {
+    "round": 3,
+    "date": "2026-12-26",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "specific_clues": 7,
+    "attempts": 72,
+    "weight_changes": {
+      "clear": -0.0002,
+      "competing": -0.0039,
+      "crossings": 0.0101,
+      "interest": -0.0085,
+      "length": -0.0451,
+      "reader_current_affairs": 0.0377,
+      "reader_entertainment": 0.044,
+      "reader_sports": 0.0255,
+      "specific": -0.014,
+      "uncertain": 0.1176,
+      "unseen": -0.0062
+    },
+    "weights": {
+      "clear": 0.9221,
+      "competing": 0.2532,
+      "crossings": 0.0467,
+      "interest": 0.0143,
+      "length": -0.0591,
+      "reader_current_affairs": 0.0602,
+      "reader_entertainment": 0.0046,
+      "reader_sports": 0.0837,
+      "specific": 0.0273,
+      "uncertain": 0.7559,
+      "unseen": -0.0328
+    }
+  },
+  {
+    "round": 4,
+    "date": "2026-12-27",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "specific_clues": 5,
+    "attempts": 96,
+    "weight_changes": {
+      "clear": 0.0006,
+      "competing": 0.0723,
+      "crossings": 0.0152,
+      "interest": -0.0073,
+      "length": -0.0429,
+      "reader_current_affairs": 0.0294,
+      "reader_entertainment": 0.0254,
+      "reader_sports": 0.0209,
+      "specific": -0.0068,
+      "uncertain": 0.004,
+      "unseen": -0.0013
+    },
+    "weights": {
+      "clear": 0.9227,
+      "competing": 0.3255,
+      "crossings": 0.0619,
+      "interest": 0.007,
+      "length": -0.102,
+      "reader_current_affairs": 0.0895,
+      "reader_entertainment": 0.0299,
+      "reader_sports": 0.1046,
+      "specific": 0.0205,
+      "uncertain": 0.7599,
+      "unseen": -0.034
+    }
+  },
+  {
+    "round": 5,
+    "date": "2026-12-28",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "specific_clues": 7,
+    "attempts": 120,
+    "weight_changes": {
+      "clear": -0.0015,
+      "competing": -0.0078,
+      "crossings": -0.0201,
+      "interest": -0.0057,
+      "length": 0.0632,
+      "reader_current_affairs": 0.0069,
+      "reader_entertainment": 0.0075,
+      "reader_sports": 0.0095,
+      "specific": -0.0169,
+      "uncertain": 0.0509,
+      "unseen": -0.0178
+    },
+    "weights": {
+      "clear": 0.9212,
+      "competing": 0.3177,
+      "crossings": 0.0417,
+      "interest": 0.0013,
+      "length": -0.0388,
+      "reader_current_affairs": 0.0964,
+      "reader_entertainment": 0.0374,
+      "reader_sports": 0.1141,
+      "specific": 0.0036,
+      "uncertain": 0.8108,
+      "unseen": -0.0518
+    }
+  }
+]

@@ -1,0 +1,208 @@
+[entertainment]
+songs|Numbers|Tunes with lyrics
+stars|Headliners|Leading performers
+special|One-off|Stand-alone TV episode
+jungle|Rainforest|Dense tropical forest
+celebrity|Big name|Famous public figure
+games|Pastimes|Activities played for fun
+radio|Airwaves|Medium heard on FM
+drummer|Percussionist|Musician who keeps time with sticks
+episode|Chapter|One instalment of a series
+ghost|Spirit|Apparition of the dead
+comics|Funnies|Stories told in panels
+actor|Performer|Performer who plays a character
+actress|Leading lady|Female performer on screen
+album|Collection of tracks|Record with a set of songs
+albums|LPs|Collections of songs on separate records
+anthem|Rousing tune|Song sung with pride
+anthems|Rousing tunes|Songs sung with pride
+band|Group|Group of musicians
+beatles|Fab Four|Liverpool quartet known as the Fab Four
+cast|Ensemble|Actors in a production
+chart|Ranking|Ranking of hit songs
+cinema|The big screen|Art of making movies
+comedy|Laughs|Genre meant to make you laugh
+concert|Live show|Live musical performance
+credits|End roll|Names that roll after a movie
+director|Film boss|Person calling the shots on set
+drama|Stage work|Play with a serious story
+film|Picture|Motion picture
+films|Pictures|Movies on the big screen
+guitar|Six-string|Instrument strummed with a pick
+horror|Scares|Genre that aims to frighten
+jazz|Swing|Music of improvisation and swing
+lyrics|Verses|Words sung to a tune
+melody|Air|Tune you might hum
+movie|Picture|Feature on the big screen
+music|Organised sound|Art of combining rhythm and melody
+novel|Fiction|Book-length work of fiction
+opera|Stage work|Drama sung to an orchestra
+piano|Keyboard|Instrument with 88 keys
+playlist|Selection|Lineup of tracks to play
+review|Critique|Critic's assessment of a work
+score|Music|Music written to accompany a film
+screen|Display|Surface for a projected image
+script|Lines|Written dialogue and directions
+sequel|Follow-up|Movie that continues an earlier story
+singer|Vocalist|Performer who carries a tune
+single|Release|One song released on its own
+song|Number|Tune with lyrics
+soprano|High voice|Highest female singing voice
+sound|Audio|What a microphone picks up
+stage|Platform|Platform for live performers
+studio|Workshop|Place where movies get made
+theatre|Playhouse|Venue for live drama
+track|Cut|One song on an album
+writer|Author|Person who puts words on the page
+feud|Bad blood|Long-running quarrel
+letters|Mail|Written messages sent by post
+obituary|Tribute|Published account of a life after death
+ecstasy|Bliss|Intense joy
+intimacy|Closeness|Deep personal closeness
+colour|Hue|What a black-and-white image lacks
+trailer|Teaser|Preview of a coming film
+magic|Enchantment|Illusion created by a trick
+series|Sequence|Run of episodes
+dance|Movement|Steps to a rhythm
+pop|Chart fare|Mainstream chart music
+record|Disc|Grooved disc played with a needle
+[sports]
+comeback|Return|Return to form after a setback
+captain|Skipper|Player who leads the team
+coach|Trainer|Person who trains a team
+manager|Boss|Person in charge of team tactics
+team|Side|Players on one side
+club|Side|Organisation fielding a team
+league|Division|Competition with a table of standings
+season|Campaign|Annual run of fixtures
+match|Contest|Game between two sides
+final|Decider|Last match for a championship
+decider|Last test|Match that settles a tied series
+victory|Win|Result for the winning side
+defeat|Loss|Result for the losing side
+draw|Tie|Result with neither side winning
+goal|Score|Point scored by putting the ball in the net
+goals|Scores|Successful shots into the net
+double|Pair|Two goals from one player
+points|Units|Units on the scoreboard
+penalty|Sanction|Kick awarded for a foul in the box
+trophy|Prize|Cup awarded to a winner
+award|Prize|Honour for an achievement
+awards|Prizes|Honours for achievements
+record|Best mark|Benchmark for others to beat
+injury|Harm|Physical damage that can sideline a player
+recovery|Healing|Return to health after injury
+surgery|Operation|Medical operation
+stadium|Arena|Ground with stands for spectators
+football|Soccer|Game played with a round ball and two goals
+cricket|Bat and ball|Sport with wickets and overs
+test|Five-day fixture|International cricket match lasting up to five days
+bowlers|Deliverers|Cricketers who send the ball down the pitch
+batting|Hitting|Facing the bowling in cricket
+boundary|Edge|Limit of the cricket field
+wicket|Stumps|Three stumps and two bails
+innings|Turn|Side's turn to bat in cricket
+runs|Scores|Units of scoring in cricket
+pitch|Field|Playing surface
+batter|Hitter|Player facing the bowling
+chess|Board game|Board game with kings and queens
+boxing|Fighting|Sport with gloves and rounds
+knockout|Finish|Win by a ten-count
+darts|Pub game|Game of throwing at a numbered board
+seed|Ranked player|Player ranked before a tournament
+slalom|Zigzag|Ski race weaving between gates
+race|Contest|Competition for the fastest finish
+playoff|Decider|Postseason contest
+touchdown|Six points|Six-point score in American football
+midfield|Centre|Area between attack and defence
+attack|Offence|Forward line of a team
+defence|Back line|Players protecting the goal
+fans|Supporters|People cheering from the stands
+rivals|Opponents|Competitors for the same prize
+title|Crown|Championship won by the best side
+transfer|Move|Switch from one club to another
+contract|Deal|Binding agreement between club and player
+appeal|Challenge|Formal request to reverse a ruling
+card|Booking|Referee's coloured warning
+referee|Official|Official who blows the whistle
+tackles|Challenges|Attempts to win the ball off an opponent
+trade|Swap|Exchange of players
+pitcher|Thrower|Baseball player on the mound
+prodigy|Young talent|Child with exceptional ability
+clause|Provision|Specific condition in a contract
+[current_affairs]
+court|Tribunal|Place where judges hear cases
+privacy|Seclusion|Right to keep personal details secret
+glasses|Specs|Eyewear with two lenses
+profits|Gains|Money left after costs
+economy|Trade|System of production and consumption
+takeover|Buyout|Purchase of a controlling stake
+rally|Rebound|Rise in share prices
+miners|Diggers|Workers who extract ore underground
+flood|Deluge|Water overflowing onto dry land
+floods|Deluges|Overflows that put land under water
+breach|Break|Unauthorised access to data
+data|Facts|Information stored by a computer
+archives|Records|Collections of historic documents
+ceasefire|Truce|Agreement to stop fighting
+truce|Pause|Temporary halt to fighting
+missile|Projectile|Guided weapon launched at a target
+missiles|Projectiles|Guided weapons launched at targets
+strike|Attack|Military blow against a target
+drone|Flier|Uncrewed aircraft
+drones|Fliers|Aircraft without pilots aboard
+school|Academy|Place where children learn
+panda|Bear|Black-and-white bamboo eater
+market|Exchange|Place for buyers and sellers
+property|Real estate|Land and buildings
+poll|Survey|Measure of public opinion
+survey|Poll|Questionnaire measuring public opinion
+heist|Robbery|Theft planned by a gang
+wine|Vintage|Drink made from fermented grapes
+fire|Blaze|Destructive blaze
+wildfire|Blaze|Uncontrolled fire in open country
+distrust|Suspicion|Lack of confidence in someone
+backlash|Reaction|Strong public reaction against something
+gadgets|Devices|Small electronic devices
+rival|Competitor|Business chasing the same customers
+justice|Fairness|Fair treatment under the law
+protests|Rallies|Public demonstrations of dissent
+election|Vote|Public vote to choose a leader
+crush|Squeeze|Dangerous crowd pressure
+border|Frontier|Line separating countries
+trial|Hearing|Hearing of a case in court
+chip|Silicon|Tiny piece of silicon with a circuit
+charges|Fees|Amounts billed for a service
+bitcoin|Crypto|Digital currency launched in 2009
+steel|Alloy|Iron alloy used in construction
+beer|Brew|Drink brewed from malt and hops
+jobs|Posts|Paid positions
+banking|Finance|Business of taking deposits and making loans
+bets|Wagers|Stakes placed on an outcome
+prices|Costs|Amounts buyers pay
+puppy|Pup|Young dog
+code|Program|Instructions written for a computer
+runway|Strip|Strip where planes take off
+lawsuit|Case|Civil action brought to court
+rates|Levels|Percentages charged on loans
+hikes|Increases|Upward moves in interest rates
+tariffs|Duties|Taxes on imports
+sales|Receipts|Goods sold by a business
+slump|Downturn|Sharp decline in demand
+consent|Permission|Agreement to allow something
+spyware|Malware|Software that secretly monitors a user
+engines|Motors|Machines that provide propulsion
+avalanche|Snowslide|Mass of snow sliding down a mountain
+memorial|Monument|Tribute to the dead
+cocktail|Mixed drink|Drink made with spirits and mixers
+payphone|Call box|Public telephone operated with coins
+housing|Homes|Supply of places to live
+oil|Crude|Fuel traded by the barrel
+growth|Expansion|Increase in economic output
+tax|Levy|Charge imposed by the state
+taxes|Levies|Charges imposed by the state
+minister|Official|Member of a government
+leader|Chief|Person at the head of a group
+power|Energy|Electricity supplied to homes
+exchange|Swap|Mutual handover of prisoners
+

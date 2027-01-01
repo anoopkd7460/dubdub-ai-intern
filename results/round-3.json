@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##SPECIAL",
+    "##O######",
+    "FANS##T##",
+    "##G###E##",
+    "DISTRUST#",
+    "R##E##T##",
+    "O##A#####",
+    "N##MUSIC#",
+    "E########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SPECIAL",
+      "clue": "Stand-alone TV episode (David Suchet in Ludwig)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26",
+        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SONGS",
+      "clue": "Tunes with lyrics (2026’s overlooked tunes)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+        "published_date": "2026-12-26",
+        "title": "The best songs of 2026 … you might not have heard"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "FANS",
+      "clue": "Supporters (Sadiki at Everton)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "published_date": "2026-12-26",
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "TEST",
+      "clue": "International cricket match lasting up to five days (Bavuma vs England)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+        "published_date": "2026-12-26",
+        "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DISTRUST",
+      "clue": "Lack of confidence in someone (Western attitudes to AI)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "published_date": "2026-12-26",
+        "title": "Western public opinion towards AI defined by distrust, survey finds"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "DRONE",
+      "clue": "Uncrewed aircraft (Yemen's Taiz)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+        "published_date": "2026-12-26",
+        "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "TEAM",
+      "clue": "Players on one side (Cowboys vs Jaguars)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/26/dallas-cowboys-game-plan-new-mexico-frisco-bowl-jaguars",
+        "published_date": "2026-12-26",
+        "title": "Cowboys deny college team found their game plan for Sunday’s clash with Jaguars"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "MUSIC",
+      "clue": "Art of combining rhythm and melody (Idris Elba and King Charles)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26",
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "4A",
+          "guess": "DISTRUST"
+        },
+        {
+          "word": "4D",
+          "guess": "DRONE"
+        },
+        {
+          "word": "1D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "2A",
+          "guess": "FANS"
+        },
+        {
+          "word": "5D",
+          "guess": "TEAM"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "4A",
+          "guess": "DISTRUST"
+        },
+        {
+          "word": "4D",
+          "guess": "DRONE"
+        },
+        {
+          "word": "1D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "2A",
+          "guess": "FANS"
+        },
+        {
+          "word": "3D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "TEAM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "DRONE"
+        },
+        {
+          "word": "4A",
+          "guess": "DISTRUST"
+        },
+        {
+          "word": "1A",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "1D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "2A",
+          "guess": "FANS"
+        },
+        {
+          "word": "3D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "TEAM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

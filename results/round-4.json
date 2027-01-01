@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#########",
+    "MAGIC##D#",
+    "U###RIVAL",
+    "S#S#U##R#",
+    "I#TEST#T#",
+    "C#R#H##S#",
+    "##I######",
+    "##K######",
+    "#REVIEW##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MAGIC",
+      "clue": "Illusion created by a trick (HBO's Harry Potter)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+        "published_date": "2026-12-27",
+        "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "MUSIC",
+      "clue": "Organised sound (London pirate broadcasts)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+        "published_date": "2026-12-27",
+        "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "CRUSH",
+      "clue": "Squeeze (Tiakola in Cameroon)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "published_date": "2026-12-27",
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "DARTS",
+      "clue": "Game of throwing at a numbered board (Beau Greaves in the last 16)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/27/beau-graves-jack-drayton-luke-littler-pdc-world-championship-darts-history",
+        "published_date": "2026-12-27",
+        "title": "Beau Greaves makes history as first woman to reach PDC World Championship last 16"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "RIVAL",
+      "clue": "Competitor (Eurostar vs Virgin)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+        "published_date": "2026-12-27",
+        "title": "Fast track: Eurostar gears up for new future with rival Virgin"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "STRIKE",
+      "clue": "Military blow against a target (Israel and Lebanon)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+        "published_date": "2026-12-27",
+        "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TEST",
+      "clue": "International cricket match lasting up to five days (Australia vs New Zealand)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/27/australia-new-zealand-third-test-boxing-day-two-report",
+        "published_date": "2026-12-27",
+        "title": "Australia’s bowlers fight back against New Zealand to leave Boxing Day Test up for grabs"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "REVIEW",
+      "clue": "Critic's assessment of a work (Dickens on the BBC)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27",
+        "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DARTS"
+        },
+        {
+          "word": "1A",
+          "guess": "MAGIC"
+        },
+        {
+          "word": "4A",
+          "guess": "RIVAL"
+        },
+        {
+          "word": "2D",
+          "guess": "CRUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MAGIC"
+        },
+        {
+          "word": "1D",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "4A",
+          "guess": "RIVAL"
+        },
+        {
+          "word": "2D",
+          "guess": "CRUSH"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTION"
+        },
+        {
+          "word": "7A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "3D",
+          "guess": "MAKES"
+        },
+        {
+          "word": "6A",
+          "guess": "TEST"
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MAGIC"
+        },
+        {
+          "word": "5D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "7A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "4A",
+          "guess": "RIVAL"
+        },
+        {
+          "word": "2D",
+          "guess": "CRUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "TEST"
+        },
+        {
+          "word": "3D",
+          "guess": "MAKES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

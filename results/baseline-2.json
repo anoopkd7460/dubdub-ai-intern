@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##FILMS##",
+    "####A####",
+    "####W##G#",
+    "M#A#S##R#",
+    "U#CLUB#O#",
+    "S#T#I##W#",
+    "I#O#TEST#",
+    "CARD###H#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "FILMS",
+      "clue": "Movies on the big screen (UK box office)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30",
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "LAWSUIT",
+      "clue": "Civil action brought to court (Snapchat and child safety)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+        "published_date": "2026-12-30",
+        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "GROWTH",
+      "clue": "Increase in economic output (AI ___, rising interest rates and more: five charts that underpin the UK economy in 2027)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+        "published_date": "2026-12-30",
+        "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "MUSIC",
+      "clue": "Art of combining rhythm and melody (Midwest emo and jazz manouche)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "published_date": "2026-12-30",
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "ACTOR",
+      "clue": "Performer who plays a character (Seth Rogen in The Invite)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30",
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "CLUB",
+      "clue": "Organisation fielding a team (Ramsey at Bristol City)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30",
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "TEST",
+      "clue": "International cricket match lasting up to five days (The MCG in the rain)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-third-test-boxing-day-five-report",
+        "published_date": "2026-12-30",
+        "title": "Rain ruins grandstand finish to third Test as MCG draw sets up decider in Sydney"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "CARD",
+      "clue": "Referee's coloured warning (Aldershot Town)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+        "published_date": "2026-12-30",
+        "title": "Aldershot Town sack player after second red card in a month for wild tackles"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CLUB"
+        },
+        {
+          "word": "2D",
+          "guess": "LAWSUIT"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "3D",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "8A",
+          "guess": "CARD"
+        },
+        {
+          "word": "4D",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "LAWSUIT"
+        },
+        {
+          "word": "6A",
+          "guess": "CLUB"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "3D",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "8A",
+          "guess": "CARD"
+        },
+        {
+          "word": "4D",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "1A",
+          "guess": "FILMS"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "COUNSEL"
+        },
+        {
+          "word": "3D",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "CLUB"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "8A",
+          "guess": "CARD"
+        },
+        {
+          "word": "4D",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

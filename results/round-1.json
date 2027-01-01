@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "#####C###",
+    "###TROPHY",
+    "DATA#U###",
+    "###K#R###",
+    "##TEST#T#",
+    "###O###I#",
+    "#MOVIE#T#",
+    "###E###L#",
+    "###REVIEW"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "COURT",
+      "clue": "Place where judges hear cases (Meta in the Netherlands)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "published_date": "2026-12-24",
+        "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "TROPHY",
+      "clue": "Cup awarded to a winner (Al-Nassr's first season under Postecoglou)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
+        "published_date": "2026-12-24",
+        "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "TAKEOVER",
+      "clue": "Purchase of a controlling stake (Imperial Brands)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+        "published_date": "2026-12-24",
+        "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DATA",
+      "clue": "Information stored by a computer (Australian jobseekers)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+        "published_date": "2026-12-24",
+        "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TEST",
+      "clue": "International cricket match lasting up to five days (Asa Tribe in isolation after missing training as illness fears hit England before ___)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+        "published_date": "2026-12-24",
+        "title": "Asa Tribe in isolation after missing training as illness fears hit England before Test"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "TITLE",
+      "clue": "Championship won by the best side (Carlsen in Istanbul)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/24/chess-sick-carlsen-faces-world-rapid-and-world-blitz-title-tests-in-istanbul",
+        "published_date": "2026-12-24",
+        "title": "Chess: Sick Carlsen faces World Rapid and World Blitz title tests in Istanbul"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MOVIE",
+      "clue": "Feature on the big screen (Marvel's Doomsday)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/24/avengers-doomsday-post-credits-marvel-taking-fans-granted",
+        "published_date": "2026-12-24",
+        "title": "The Avengers: Doomsday post-credits farrago shows that Marvel is taking its fans for granted. Bad idea"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "REVIEW",
+      "clue": "Critic's assessment of a work (Miranda Hart on the BBC)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24",
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "2D",
+          "guess": "TAKEOVER"
+        },
+        {
+          "word": "3A",
+          "guess": "DATA"
+        },
+        {
+          "word": "5D",
+          "guess": "TITLE"
+        },
+        {
+          "word": "1D",
+          "guess": "COURT"
+        },
+        {
+          "word": "4A",
+          "guess": "TEST"
+        },
+        {
+          "word": "2A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "6A",
+          "guess": "COVER"
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "1D",
+          "guess": "COURT"
+        },
+        {
+          "word": "2D",
+          "guess": "TAKEOVER"
+        },
+        {
+          "word": "3A",
+          "guess": "DATA"
+        },
+        {
+          "word": "2A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "4A",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "TITLE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "COURT"
+        },
+        {
+          "word": "3A",
+          "guess": "SITE"
+        },
+        {
+          "word": "2D",
+          "guess": "TAKEOVER"
+        },
+        {
+          "word": "7A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "5D",
+          "guess": "TITLE"
+        },
+        {
+          "word": "2A",
+          "guess": "TROPHY"
+        },
+        {
+          "word": "4A",
+          "guess": "TEST"
+        },
+        {
+          "word": "6A",
+          "guess": "COVER"
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

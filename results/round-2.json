@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "T##POINTS",
+    "E#H#####O",
+    "S#O#G#P#U",
+    "TOUCHDOWN",
+    "##S#O#L#D",
+    "#MISSILE#",
+    "##N#T####",
+    "##G######",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "International cricket match lasting up to five days (Asa Tribe in South Africa)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+        "published_date": "2026-12-25",
+        "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "POINTS",
+      "clue": "Units on the scoreboard (Buffalo vs Denver)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+        "published_date": "2026-12-25",
+        "title": "NFL Christmas roundup: Allen lifts Bills past Denver as Bears clinch playoff spot and Seahawks top Rams"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SOUND",
+      "clue": "What a microphone picks up (Melbourne duo Synergy Trilogy)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+        "published_date": "2026-12-25",
+        "title": "The 10 best experimental albums of 2026"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "HOUSING",
+      "clue": "Supply of places to live (UK property in 2027)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25",
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "GHOST",
+      "clue": "Apparition of the dead (Amandaland at Christmas)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
+        "published_date": "2026-12-25",
+        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "POLL",
+      "clue": "Measure of public opinion (British attitudes to wearable tech)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "published_date": "2026-12-25",
+        "title": "Most Britons uncomfortable over use of smart glasses, poll finds"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "TOUCHDOWN",
+      "clue": "Six-point score in American football (Texans vs Eagles)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve",
+        "published_date": "2026-12-25",
+        "title": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "MISSILE",
+      "clue": "Guided weapon launched at a target (Nato in Finland)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25",
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TOUCHDOWN"
+        },
+        {
+          "word": "5D",
+          "guess": "GHOST"
+        },
+        {
+          "word": "6D",
+          "guess": "POLL"
+        },
+        {
+          "word": "8A",
+          "guess": "MISSILE"
+        },
+        {
+          "word": "1D",
+          "guess": "TEST"
+        },
+        {
+          "word": "2A",
+          "guess": "DENVER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TOUCHDOWN"
+        },
+        {
+          "word": "5D",
+          "guess": "GHOST"
+        },
+        {
+          "word": "6D",
+          "guess": "POLL"
+        },
+        {
+          "word": "8A",
+          "guess": "MISSILE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 4,
+      "gave_up": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TOUCHDOWN"
+        },
+        {
+          "word": "5D",
+          "guess": "GHOST"
+        },
+        {
+          "word": "6D",
+          "guess": "POLL"
+        },
+        {
+          "word": "8A",
+          "guess": "MISSILE"
+        },
+        {
+          "word": "4D",
+          "guess": "HOUSING"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}
