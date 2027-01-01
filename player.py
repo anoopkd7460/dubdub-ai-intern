@@ -22,7 +22,9 @@ def reading(articles, associations, interest):
         headline = set(tokens(article["title"]))
         counts = article["counts"] if article["topic"] == interest else {}
         terms = headline | counts.keys()
-        context = (set(tokens(article["subject"])) | headline) - STOP
+        context = headline - STOP
+        if counts:
+            context |= set(counts)
         candidates = {}
         for token in terms - STOP:
             if 3 <= len(token) <= 9:

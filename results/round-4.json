@@ -33,7 +33,7 @@
       "row": 2,
       "col": 1,
       "answer": "MUSIC",
-      "clue": "Organised sound (London pirate broadcasts)",
+      "clue": "Art of combining rhythm and melody (London pirate broadcasts)",
       "topic": "entertainment",
       "source": {
         "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
@@ -103,7 +103,7 @@
       "row": 5,
       "col": 3,
       "answer": "TEST",
-      "clue": "International cricket match lasting up to five days (Australia vs New Zealand)",
+      "clue": "Five-day fixture (Australia vs New Zealand)",
       "topic": "sports",
       "source": {
         "url": "https://www.theguardian.com/sport/2026/dec/27/australia-new-zealand-third-test-boxing-day-two-report",
@@ -135,12 +135,12 @@
           "guess": "DARTS"
         },
         {
-          "word": "1A",
-          "guess": "MAGIC"
-        },
-        {
           "word": "4A",
           "guess": "RIVAL"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTION"
         },
         {
           "word": "2D",
@@ -159,11 +159,11 @@
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "1A",
           "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     },
     {
@@ -174,8 +174,8 @@
           "guess": "MAGIC"
         },
         {
-          "word": "1D",
-          "guess": "MUSIC"
+          "word": "5D",
+          "guess": "ACTION"
         },
         {
           "word": "4A",
@@ -186,10 +186,6 @@
           "guess": "CRUSH"
         },
         {
-          "word": "5D",
-          "guess": "ACTION"
-        },
-        {
           "word": "7A",
           "guess": "REVIEW"
         },
@@ -198,20 +194,20 @@
           "guess": "MAKES"
         },
         {
+          "word": "1D",
+          "guess": "MUSIC"
+        },
+        {
           "word": "6A",
-          "guess": "TEST"
+          "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
-        {
-          "word": "1A",
-          "guess": "MAGIC"
-        },
         {
           "word": "5D",
           "guess": "STRIKE"
@@ -239,9 +235,13 @@
         {
           "word": "1D",
           "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     }
   ]

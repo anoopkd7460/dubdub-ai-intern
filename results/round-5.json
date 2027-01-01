@@ -2,15 +2,15 @@
   "puzzle_id": "round-5",
   "news_date": "2026-12-28",
   "grid": [
-    "CHARGES##",
-    "######E##",
-    "###TRIAL#",
-    "R#L###S##",
-    "ELECTION#",
-    "V#A#E#N##",
-    "I#G#A####",
-    "E#U#MUSIC",
-    "W#E######"
+    "PITCHER##",
+    "I#E######",
+    "A#ANTHEMS",
+    "N#M#R###O",
+    "O###I#C#N",
+    "##COACH#G",
+    "####L#I##",
+    "######P##",
+    "#########"
   ],
   "words": [
     {
@@ -18,90 +18,34 @@
       "direction": "across",
       "row": 1,
       "col": 1,
-      "answer": "CHARGES",
-      "clue": "Amounts billed for a service (Nvidia and Megaspeed)",
-      "topic": "current_affairs",
+      "answer": "PITCHER",
+      "clue": "Baseball player on the mound (The Marlins' loss)",
+      "topic": "sports",
       "source": {
-        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
         "published_date": "2026-12-28",
-        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling"
+        "title": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PIANO",
+      "clue": "Instrument with 88 keys (Charlotte Church on TV)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/tv-tonight-charlotte-church-claudia-winkleman-the-piano",
+        "published_date": "2026-12-28",
+        "title": "TV tonight: Charlotte Church joins The Piano for a festive singalong"
       }
     },
     {
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "SEASON",
-      "clue": "Annual run of fixtures (Jones and the Cowboys)",
-      "topic": "sports",
-      "source": {
-        "url": "https://www.theguardian.com/sport/2026/dec/28/jones-has-never-felt-stronger-about-making-changes-amid-wreckage-of-cowboys-season",
-        "published_date": "2026-12-28",
-        "title": "Jones has never ‘felt stronger’ about making changes amid wreckage of Cowboys’ season"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 4,
-      "answer": "TRIAL",
-      "clue": "Hearing (Palestinian peace activist)",
-      "topic": "current_affairs",
-      "source": {
-        "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-        "published_date": "2026-12-28",
-        "title": "Israeli court upholds detention of Palestinian peace activist without trial"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "REVIEW",
-      "clue": "Critic's assessment of a work (My Close Encounters on Netflix)",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/dolphins-my-close-encounters-netflix-review",
-        "published_date": "2026-12-28",
-        "title": "Dolphins: My Close Encounters review – a beautiful love letter to the underwater world"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
       "col": 3,
-      "answer": "LEAGUE",
-      "clue": "Competition with a table of standings (David Raya at Arsenal)",
-      "topic": "sports",
-      "source": {
-        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
-        "published_date": "2026-12-28",
-        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "ELECTION",
-      "clue": "Public vote to choose a leader (Serbia's students)",
-      "topic": "current_affairs",
-      "source": {
-        "url": "https://www.theguardian.com/world/2026/dec/28/serbia-student-movement-president-radomir-saicic-election",
-        "published_date": "2026-12-28",
-        "title": "Serbia’s student movement faces ideological reckoning after presidential election"
-      }
-    },
-    {
-      "id": "7D",
-      "direction": "down",
-      "row": 5,
-      "col": 5,
       "answer": "TEAM",
       "clue": "Players on one side (Football leadership)",
       "topic": "sports",
@@ -112,17 +56,73 @@
       }
     },
     {
-      "id": "8A",
+      "id": "3A",
       "direction": "across",
-      "row": 8,
-      "col": 5,
-      "answer": "MUSIC",
-      "clue": "Art of combining rhythm and melody (Dexys and the year's five-star picks)",
+      "row": 3,
+      "col": 3,
+      "answer": "ANTHEMS",
+      "clue": "Songs sung with pride (Dexys and the year's five-star picks)",
       "topic": "entertainment",
       "source": {
         "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
         "published_date": "2026-12-28",
         "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "TRIAL",
+      "clue": "Hearing of a case in court (Palestinian peace activist)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+        "published_date": "2026-12-28",
+        "title": "Israeli court upholds detention of Palestinian peace activist without trial"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "SONG",
+      "clue": "Tune with lyrics (Frank Ocean's return)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28",
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "CHIP",
+      "clue": "Tiny piece of silicon with a circuit (Nvidia and Megaspeed)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28",
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "COACH",
+      "clue": "Person who trains a team (Corberán and Ipswich)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28",
+        "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach"
       }
     }
   ],
@@ -131,117 +131,117 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "ELECTION"
+          "word": "7A",
+          "guess": "COACH"
         },
         {
-          "word": "4D",
-          "guess": "REVIEW"
-        },
-        {
-          "word": "2D",
-          "guess": "SEASON"
+          "word": "1D",
+          "guess": "PIANO"
         },
         {
           "word": "1A",
-          "guess": "CHARGES"
+          "guess": "PITCHER"
         },
         {
-          "word": "5D",
-          "guess": "LEAGUE"
+          "word": "6D",
+          "guess": "CHIP"
         },
         {
           "word": "3A",
+          "guess": "KARAOKE"
+        },
+        {
+          "word": "4D",
           "guess": "TRIAL"
         },
         {
-          "word": "7D",
+          "word": "2D",
           "guess": "THEY"
         },
         {
-          "word": "8A",
+          "word": "5D",
           "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "ELECTION"
-        },
-        {
-          "word": "4D",
-          "guess": "REVIEW"
+          "word": "1D",
+          "guess": "PIANO"
         },
         {
           "word": "1A",
-          "guess": "CHARGES"
+          "guess": "PITCHER"
         },
         {
-          "word": "2D",
-          "guess": "SEASON"
+          "word": "7A",
+          "guess": "COACH"
         },
         {
-          "word": "3A",
+          "word": "6D",
+          "guess": "CHIP"
+        },
+        {
+          "word": "4D",
           "guess": "TRIAL"
         },
         {
+          "word": "3A",
+          "guess": ""
+        },
+        {
           "word": "5D",
-          "guess": "LEAGUE"
+          "guess": ""
         },
         {
-          "word": "8A",
-          "guess": "TITLE"
-        },
-        {
-          "word": "7D",
+          "word": "2D",
           "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "ELECTION"
-        },
-        {
-          "word": "4D",
-          "guess": "REVIEW"
+          "word": "1D",
+          "guess": "PIANO"
         },
         {
           "word": "1A",
-          "guess": "CHARGES"
+          "guess": "PITCHER"
         },
         {
-          "word": "2D",
-          "guess": "SEASON"
+          "word": "7A",
+          "guess": "COACH"
         },
         {
-          "word": "3A",
+          "word": "6D",
+          "guess": "CHIP"
+        },
+        {
+          "word": "4D",
           "guess": "TRIAL"
         },
         {
+          "word": "3A",
+          "guess": "BITCOIN"
+        },
+        {
           "word": "5D",
-          "guess": "LEAGUE"
+          "guess": "CUBA"
         },
         {
-          "word": "8A",
-          "guess": ""
-        },
-        {
-          "word": "7D",
+          "word": "2D",
           "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     }
   ]

@@ -32,7 +32,7 @@ def simulate(day, name, policy, data):
     plays = []
     for persona in LIMITS:
         topic = persona.removesuffix("_fan")
-        visible = [{"subject": a["subject"], "title": a["title"], "topic": a["topic"],
+        visible = [{"title": a["title"], "topic": a["topic"],
                     "counts": a["counts"] if a["topic"] == topic else {}} for a in articles]
         vocabulary = {token for a in visible for token in tokens(a["title"])}
         for a in visible:
@@ -69,7 +69,7 @@ def main():
         save(args.out / "results" / (name + ".json"), puzzle)
         changes = policy.update(choices, puzzle["plays"])
         log.append(dict(round=i, date=day, scores=scores(puzzle),
-                        specific_clues=sum(style for entry, style, crossings in choices.values()),
+                        specific_clues=sum(style for _, style, _ in choices.values()),
                         attempts=len(policy.samples), weight_changes=changes,
                         weights={k: round(v, 4) for k, v in policy.weights.items()}))
         print(name, day, scores(puzzle), flush=True)
@@ -79,7 +79,7 @@ def main():
     for i, day in enumerate(days[5:], 1):
         name = f"final-{i}"
         data = read(day)
-        puzzle, choices = simulate(day, name, policy, data)
+        puzzle, _ = simulate(day, name, policy, data)
         save(args.out / "final" / (name + ".json"), puzzle)
         baseline, _ = simulate(day, "baseline-" + str(i), Policy(), data)
         save(args.out / "results" / (baseline["puzzle_id"] + ".json"), baseline)

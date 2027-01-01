@@ -2,52 +2,52 @@
   "puzzle_id": "final-1",
   "news_date": "2026-12-29",
   "grid": [
-    "#########",
-    "#SEASON##",
-    "###L#####",
-    "###B#O##F",
-    "##PUPPY#I",
-    "#C#M#E##L",
-    "JOBS#R##M",
-    "#D##DARTS",
-    "#E#######"
+    "S########",
+    "TEST#J###",
+    "R#O#SONGS",
+    "I#P##B##L",
+    "K#RUNS##A",
+    "E#A#####L",
+    "##N#####O",
+    "#CODE###M",
+    "#########"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
-      "row": 2,
-      "col": 2,
-      "answer": "SEASON",
-      "clue": "Annual run of fixtures (Mikaela Shiffrin in Austria)",
-      "topic": "sports",
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "STRIKE",
+      "clue": "Military blow against a target (Polymarket and Cuba)",
+      "topic": "current_affairs",
       "source": {
-        "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+        "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
         "published_date": "2026-12-29",
-        "title": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory"
+        "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
+      "id": "2A",
+      "direction": "across",
       "row": 2,
-      "col": 4,
-      "answer": "ALBUMS",
-      "clue": "Collections of songs on separate records (Readers' 2026 picks)",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "TEST",
+      "clue": "International cricket match lasting up to five days (Steve Smith in Australia)",
+      "topic": "sports",
       "source": {
-        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/australia-new-zealand-third-test-boxing-day-four-report",
         "published_date": "2026-12-29",
-        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year"
+        "title": "Dogged Steve Smith helps Australia retain hope heading into final day of third NZ Test"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 4,
-      "col": 6,
-      "answer": "OPERA",
-      "clue": "Drama sung to an orchestra (Leontyne Price in Tosca)",
+      "row": 2,
+      "col": 3,
+      "answer": "SOPRANO",
+      "clue": "Highest female singing voice (Leontyne Price in Tosca)",
       "topic": "entertainment",
       "source": {
         "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
@@ -58,35 +58,63 @@
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 9,
-      "answer": "FILMS",
-      "clue": "Movies on the big screen (The 2027 watchlist)",
-      "topic": "entertainment",
+      "row": 2,
+      "col": 6,
+      "answer": "JOBS",
+      "clue": "Posts (Poundstretcher)",
+      "topic": "current_affairs",
       "source": {
-        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
         "published_date": "2026-12-29",
-        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027"
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "PUPPY",
-      "clue": "Young dog (Max at the Vatican)",
-      "topic": "current_affairs",
+      "row": 3,
+      "col": 5,
+      "answer": "SONGS",
+      "clue": "Tunes with lyrics (Readers' 2026 picks)",
+      "topic": "entertainment",
       "source": {
-        "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
         "published_date": "2026-12-29",
-        "title": "Vatican publishes photos of new papal puppy Max"
+        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year"
       }
     },
     {
       "id": "6D",
       "direction": "down",
-      "row": 6,
+      "row": 3,
+      "col": 9,
+      "answer": "SLALOM",
+      "clue": "Ski race weaving between gates (Mikaela Shiffrin in Austria)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+        "published_date": "2026-12-29",
+        "title": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "RUNS",
+      "clue": "Units of scoring in cricket (South Africa vs England)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/29/south-africa-england-second-test-day-four-match-report-cricket",
+        "published_date": "2026-12-29",
+        "title": "England reduced to rubble as South Africa win second Test to level series"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
       "col": 2,
       "answer": "CODE",
       "clue": "Instructions written for a computer (Google's Gemini)",
@@ -96,34 +124,6 @@
         "published_date": "2026-12-29",
         "title": "Cyber-attackers steal code linked to Google’s Gemini AI models"
       }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "JOBS",
-      "clue": "Paid positions (Poundstretcher)",
-      "topic": "current_affairs",
-      "source": {
-        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-        "published_date": "2026-12-29",
-        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 8,
-      "col": 5,
-      "answer": "DARTS",
-      "clue": "Game of throwing at a numbered board (Greaves vs Rob Cross)",
-      "topic": "sports",
-      "source": {
-        "url": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
-        "published_date": "2026-12-29",
-        "title": "Beau Greaves unable to conjure another world darts miracle in defeat by Rob Cross"
-      }
     }
   ],
   "plays": [
@@ -131,117 +131,117 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "CODE"
+          "word": "3D",
+          "guess": "SOPRANO"
         },
         {
           "word": "8A",
-          "guess": "DARTS"
+          "guess": "CODE"
         },
         {
-          "word": "2D",
-          "guess": "ALBUMS"
-        },
-        {
-          "word": "5A",
-          "guess": "PUPPY"
-        },
-        {
-          "word": "7A",
-          "guess": "JOBS"
-        },
-        {
-          "word": "1A",
+          "word": "6D",
           "guess": "SLALOM"
         },
         {
-          "word": "4D",
-          "guess": "FILMS"
+          "word": "1D",
+          "guess": "STRIKE"
         },
         {
-          "word": "3D",
+          "word": "2A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "ROLE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
           "guess": ""
         }
       ],
-      "words_solved": 6,
-      "gave_up": false
+      "words_solved": 5,
+      "gave_up": true
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "CODE"
-        },
-        {
-          "word": "2D",
-          "guess": "ALBUMS"
-        },
-        {
-          "word": "5A",
-          "guess": "PUPPY"
+          "word": "3D",
+          "guess": "SOPRANO"
         },
         {
           "word": "8A",
-          "guess": "DARTS"
+          "guess": "CODE"
         },
         {
-          "word": "3D",
-          "guess": "OPERA"
+          "word": "1D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "6D",
+          "guess": "SLALOM"
+        },
+        {
+          "word": "2A",
+          "guess": "TEST"
         },
         {
           "word": "7A",
-          "guess": "JOBS"
+          "guess": ""
         },
         {
-          "word": "1A",
-          "guess": "SLALOM"
+          "word": "5A",
+          "guess": ""
         },
         {
           "word": "4D",
           "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "CODE"
-        },
-        {
-          "word": "5A",
-          "guess": "PUPPY"
-        },
-        {
-          "word": "2D",
-          "guess": "ALBUMS"
+          "word": "3D",
+          "guess": "SOPRANO"
         },
         {
           "word": "8A",
-          "guess": "DARTS"
+          "guess": "CODE"
         },
         {
-          "word": "7A",
-          "guess": "JOBS"
+          "word": "1D",
+          "guess": "STRIKE"
         },
         {
-          "word": "1A",
+          "word": "6D",
           "guess": "SLALOM"
         },
         {
-          "word": "4D",
-          "guess": "FILMS"
+          "word": "2A",
+          "guess": "TEST"
         },
         {
-          "word": "3D",
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     }
   ]

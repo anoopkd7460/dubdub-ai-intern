@@ -131,10 +131,6 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "REVIEW"
-        },
-        {
           "word": "2D",
           "guess": "TAKEOVER"
         },
@@ -143,16 +139,20 @@
           "guess": "DATA"
         },
         {
+          "word": "7A",
+          "guess": "REVIEW"
+        },
+        {
           "word": "5D",
           "guess": "TITLE"
         },
         {
-          "word": "1D",
-          "guess": "COURT"
+          "word": "4A",
+          "guess": "WEEK"
         },
         {
-          "word": "4A",
-          "guess": "TEST"
+          "word": "1D",
+          "guess": "COURT"
         },
         {
           "word": "2A",
@@ -160,10 +160,10 @@
         },
         {
           "word": "6A",
-          "guess": "COVER"
+          "guess": ""
         }
       ],
-      "words_solved": 7,
+      "words_solved": 6,
       "gave_up": false
     },
     {
@@ -174,10 +174,6 @@
           "guess": "STRIKE"
         },
         {
-          "word": "1D",
-          "guess": "COURT"
-        },
-        {
           "word": "2D",
           "guess": "TAKEOVER"
         },
@@ -186,16 +182,20 @@
           "guess": "DATA"
         },
         {
-          "word": "2A",
-          "guess": "TROPHY"
+          "word": "5D",
+          "guess": "TITLE"
+        },
+        {
+          "word": "1D",
+          "guess": "COURT"
         },
         {
           "word": "4A",
           "guess": "TEST"
         },
         {
-          "word": "5D",
-          "guess": "TITLE"
+          "word": "2A",
+          "guess": "TROPHY"
         },
         {
           "word": "6A",
@@ -208,10 +208,6 @@
     {
       "persona": "current_affairs_fan",
       "attempts": [
-        {
-          "word": "1D",
-          "guess": "COURT"
-        },
         {
           "word": "3A",
           "guess": "SITE"
@@ -229,12 +225,16 @@
           "guess": "TITLE"
         },
         {
-          "word": "2A",
-          "guess": "TROPHY"
+          "word": "1D",
+          "guess": "COURT"
         },
         {
           "word": "4A",
           "guess": "TEST"
+        },
+        {
+          "word": "2A",
+          "guess": "TROPHY"
         },
         {
           "word": "6A",

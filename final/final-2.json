@@ -33,7 +33,7 @@
       "row": 1,
       "col": 5,
       "answer": "LAWSUIT",
-      "clue": "Civil action brought to court (Snapchat and child safety)",
+      "clue": "Case (Snapchat and child safety)",
       "topic": "current_affairs",
       "source": {
         "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
@@ -47,7 +47,7 @@
       "row": 3,
       "col": 8,
       "answer": "GROWTH",
-      "clue": "Expansion (AI ___, rising interest rates and more: five charts that underpin the UK economy in 2027)",
+      "clue": "Increase in economic output (AI ___, rising interest rates and more: five charts that underpin the UK economy in 2027)",
       "topic": "current_affairs",
       "source": {
         "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
@@ -139,32 +139,32 @@
           "guess": "LAWSUIT"
         },
         {
-          "word": "5D",
-          "guess": "ACTOR"
-        },
-        {
           "word": "7A",
           "guess": "TEST"
         },
         {
-          "word": "8A",
-          "guess": "CARD"
-        },
-        {
-          "word": "4D",
-          "guess": "MUSIC"
-        },
-        {
           "word": "3D",
-          "guess": ""
+          "guess": "GROWTH"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "8A",
+          "guess": "MORE"
         },
         {
           "word": "1A",
           "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
         }
       ],
-      "words_solved": 6,
-      "gave_up": false
+      "words_solved": 5,
+      "gave_up": true
     },
     {
       "persona": "entertainment_fan",
@@ -182,66 +182,66 @@
           "guess": "ACTOR"
         },
         {
+          "word": "8A",
+          "guess": "MORE"
+        },
+        {
           "word": "7A",
           "guess": "TEST"
-        },
-        {
-          "word": "8A",
-          "guess": "CARD"
-        },
-        {
-          "word": "4D",
-          "guess": "MUSIC"
-        },
-        {
-          "word": "1A",
-          "guess": "FILMS"
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        }
-      ],
-      "words_solved": 7,
-      "gave_up": false
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "2D",
-          "guess": "COUNSEL"
-        },
-        {
-          "word": "5D",
-          "guess": "ACTOR"
-        },
-        {
-          "word": "6A",
-          "guess": "CLUB"
-        },
-        {
-          "word": "8A",
-          "guess": "CARD"
-        },
-        {
-          "word": "4D",
-          "guess": "MUSIC"
         },
         {
           "word": "3D",
           "guess": "GROWTH"
         },
         {
-          "word": "7A",
-          "guess": "TEST"
+          "word": "1A",
+          "guess": "FILMS"
         },
         {
-          "word": "1A",
+          "word": "4D",
           "guess": ""
         }
       ],
       "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GROWTH"
+        },
+        {
+          "word": "2D",
+          "guess": "LAWSUIT"
+        },
+        {
+          "word": "6A",
+          "guess": "CLUB"
+        },
+        {
+          "word": "7A",
+          "guess": "TEST"
+        },
+        {
+          "word": "8A",
+          "guess": "SACK"
+        },
+        {
+          "word": "5D",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "1A",
+          "guess": "DALAI"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
       "gave_up": false
     }
   ]

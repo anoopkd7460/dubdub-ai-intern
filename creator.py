@@ -18,7 +18,7 @@ class Entry:
     source: dict
     hints: tuple
     headline: bool
-    difficulty: dict
+    evidence: dict
 
 
 def candidates(articles, associations):
@@ -48,18 +48,16 @@ def candidates(articles, associations):
             hints = tuple(f"{hint} ({subject})" for hint in vocabulary[word])
             if any(word in re.sub("[^a-z]", "", hint.lower()) for hint in hints):
                 continue
-            # Use an isolated, empty pattern to measure ambiguity before layout.
-            # No attempts, answer checks or simulated plays happen in this stage.
-            difficulty = {}
+            # Cache lexical evidence before layout. Later, restrict the evidence
+            # to words compatible with the available crossing letters.
+            evidence = {}
             for fan, deck in cards.items():
                 for style, hint in enumerate(hints):
                     clue = Clue("", hint, tuple(range(len(word))))
                     scores = guess(clue, deck, {}, scores_only=True)
-                    own = scores.get(word.upper(), 0)
-                    next_best = max((s for w, s in scores.items() if w != word.upper()), default=0)
-                    difficulty[fan, style] = (own, own - next_best)
+                    evidence[fan, style] = scores
             entries.append(Entry(word.upper(), article["topic"], source, hints, word in headline,
-                                 difficulty))
+                                 evidence))
     return entries
 
 
@@ -139,20 +137,27 @@ def layouts(entries, seed, count):
             count -= 1
 
 
-def features(entry, style, persona, crossings):
-    interest = persona.removesuffix("_fan")
-    support, margin = entry.difficulty[persona, style]
-    if support == 0:
-        level = "unseen"
-    elif margin < 0:
-        level = "competing"
-    elif support + min(1, margin) >= 3.5 and margin > 0:
-        level = "clear"
-    else:
-        level = "uncertain"
-    return {level: 1, "specific": style, "crossings": crossings - 2,
-            "interest": int(entry.topic == interest), "length": (len(entry.answer) - 5) / 3,
-            "reader_" + interest: 1}
+def difficulty(entry, style, persona, visible=()):
+    scores = entry.evidence[persona, style]
+    answer = entry.answer
+    support = scores.get(answer, 0)
+    if not support:
+        return "unseen"
+    next_best = max((s for w, s in scores.items()
+                     if w != answer and all(w[j] == answer[j] for j in visible)), default=0)
+    margin = support - next_best
+    support += 0.8 * len(visible)
+    if margin < 0:
+        return "competing"
+    if support + min(1, margin) >= 3.5 and margin > 0:
+        return "clear"
+    return "uncertain"
+
+
+def features(entry, style, persona, visible):
+    level = difficulty(entry, style, persona, visible)
+    return {level: 1, "specific": style, "revealed": int(bool(visible)),
+            "reader_" + persona: 1}
 
 
 class Policy:
@@ -161,18 +166,22 @@ class Policy:
         self.prior = {"clear": 0.95, "uncertain": 0.5, "competing": 0.3, "unseen": 0.0}
         self.samples = []
 
-    def estimate(self, entry, style, persona, crossings):
-        values = features(entry, style, persona, crossings)
+    def estimate(self, entry, style, persona, visible):
+        values = features(entry, style, persona, visible)
         score = sum(self.weights[key] * value for key, value in values.items())
         return max(0.01, min(0.99, score))
 
     def update(self, choices, plays):
         old = self.weights.copy()
         for play in plays:
+            known = set()
             for attempt in play["attempts"]:
-                entry, style, crossings = choices[attempt["word"]]
+                entry, style, cells = choices[attempt["word"]]
+                visible = tuple(i for i, cell in enumerate(cells) if cell in known)
                 solved = int(entry.answer == attempt["guess"])
-                self.samples.append((features(entry, style, play["persona"], crossings), solved))
+                self.samples.append((features(entry, style, play["persona"], visible), solved))
+                if solved:
+                    known.update(cells)
         # Regularised least squares, coordinate descent on all observations so far.
         keys = sorted({key for values, _ in self.samples for key in values})
         for _ in range(35):
@@ -188,6 +197,34 @@ class Policy:
         return {key: round(self.weights[key] - old[key], 4) for key in keys}
 
 
+def forecast(layout, styles, policy, persona):
+    # Estimate which letters are likely to be available from straightforward clues.
+    known = set()
+    total = 0
+    waiting = []
+    for (entry, cells, _), style in zip(layout, styles):
+        if difficulty(entry, style, persona) == "clear":
+            known.update(cells)
+            total += policy.estimate(entry, style, persona, ())
+        else:
+            waiting.append((entry, cells, style))
+    # A word made clear by the first crossings may unlock a second set.
+    pending = []
+    unlocked = set()
+    for entry, cells, style in waiting:
+        visible = tuple(i for i, cell in enumerate(cells) if cell in known)
+        if difficulty(entry, style, persona, visible) == "clear":
+            unlocked.update(cells)
+            total += policy.estimate(entry, style, persona, visible)
+        else:
+            pending.append((entry, cells, style))
+    known.update(unlocked)
+    for entry, cells, style in pending:
+        visible = tuple(i for i, cell in enumerate(cells) if cell in known)
+        total += policy.estimate(entry, style, persona, visible)
+    return total
+
+
 def choose(entries, seed, policy):
     best = None
     for layout in layouts(entries, seed, 64):
@@ -200,16 +237,30 @@ def choose(entries, seed, policy):
             value = quality
             styles = [1] * 8
         else:
-            predictions = [[tuple(policy.estimate(entry, style, fan, sum(occupied[c] == 2 for c in cells))
-                                  for fan in LIMITS) for style in (0, 1)] for entry, cells, _ in layout]
-            value = float("-inf")
-            for mask in range(256):
-                trial = [(mask >> i) & 1 for i in range(8)]
-                totals = [sum(row[style][p] for row, style in zip(predictions, trial))
-                          for p in range(3)]
-                score = quality - sum((n - 5.5) ** 2 for n in totals) + 0.10 * sum(trial)
-                if score > value:
-                    value, styles = score, trial
+            # Discourage clues that look clear to one reader but point to an
+            # unrelated competing word for another reader.
+            ambiguity = []
+            for entry, _, _ in layout:
+                costs = []
+                for style in (0, 1):
+                    levels = {difficulty(entry, style, fan) for fan in LIMITS}
+                    costs.append(0.2 if {"clear", "competing"} <= levels else 0)
+                ambiguity.append(costs)
+
+            def objective(styles):
+                totals = [forecast(layout, styles, policy, fan) for fan in LIMITS]
+                penalty = sum(costs[s] for costs, s in zip(ambiguity, styles))
+                return quality - sum((n - 5.5) ** 2 for n in totals) + 0.10 * sum(styles) - penalty
+
+            styles = [1] * 8
+            value = objective(styles)
+            for _ in range(2):
+                for i in range(8):
+                    trial = styles.copy()
+                    trial[i] = 1 - trial[i]
+                    score = objective(trial)
+                    if score > value:
+                        value, styles = score, trial
         if best is None or value > best[0]:
             best = value, layout, styles
     if best is None:
@@ -222,7 +273,6 @@ def build(entries, seed, policy):
     starts = sorted({cells[0] for _, cells, _ in layout})
     grid = [["#"] * 9 for _ in range(9)]
     words, choices = [], {}
-    occupied = Counter(cell for _, cells, _ in layout for cell in cells)
     for (entry, cells, down), style in zip(layout, styles):
         row, col = cells[0]
         key = str(starts.index(cells[0]) + 1) + ("D" if down else "A")
@@ -231,7 +281,7 @@ def build(entries, seed, policy):
         words.append(dict(id=key, direction="down" if down else "across", row=row + 1,
                           col=col + 1, answer=entry.answer, clue=entry.hints[style],
                           topic=entry.topic, source=entry.source))
-        choices[key] = entry, style, sum(occupied[cell] == 2 for cell in cells)
+        choices[key] = entry, style, cells
     words.sort(key=lambda word: (word["row"], word["col"], word["direction"]))
     return ["".join(row) for row in grid], words, choices
 

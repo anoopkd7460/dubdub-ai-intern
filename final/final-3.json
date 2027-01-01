@@ -2,106 +2,22 @@
   "puzzle_id": "final-3",
   "news_date": "2026-12-31",
   "grid": [
-    "########E",
-    "##L#D###C",
-    "##E#RATES",
-    "C#T#O#A#T",
-    "A#T#N#R#A",
-    "R#E#E#I#S",
-    "DARTS#F#Y",
-    "##S###F##",
-    "####MUSIC"
+    "####DARTS",
+    "#T####E#O",
+    "TRIAL#V#N",
+    "#U####I#G",
+    "#CRICKET#",
+    "#E##A#W##",
+    "####R####",
+    "#FEUD####",
+    "#########"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 9,
-      "answer": "ECSTASY",
-      "clue": "Intense joy (Philip Glass)",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
-        "published_date": "2026-12-31",
-        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "LETTERS",
-      "clue": "Written messages sent by post (Kubrick and Full Metal Jacket)",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
-        "published_date": "2026-12-31",
-        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
       "col": 5,
-      "answer": "DRONES",
-      "clue": "Fliers (Ukraine at New Year)",
-      "topic": "current_affairs",
-      "source": {
-        "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
-        "published_date": "2026-12-31",
-        "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "RATES",
-      "clue": "Levels (FTSE 100)",
-      "topic": "current_affairs",
-      "source": {
-        "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-        "published_date": "2026-12-31",
-        "title": "FTSE 100 ends the year 10% up despite war and rising interest rates"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "TARIFFS",
-      "clue": "Taxes on imports (Canada's car exports)",
-      "topic": "current_affairs",
-      "source": {
-        "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-        "published_date": "2026-12-31",
-        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 4,
-      "col": 1,
-      "answer": "CARD",
-      "clue": "Referee's coloured warning (Tyrone Mings at Aston Villa)",
-      "topic": "sports",
-      "source": {
-        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-        "published_date": "2026-12-31",
-        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
       "answer": "DARTS",
       "clue": "Game of throwing at a numbered board (Beau Greaves)",
       "topic": "sports",
@@ -112,17 +28,101 @@
       }
     },
     {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 5,
-      "answer": "MUSIC",
-      "clue": "Organised sound (Artists to watch in 2027)",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "REVIEW",
+      "clue": "Critique (Pegah Ahangarani's Iranian documentary)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31",
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SONG",
+      "clue": "Tune with lyrics (Artists to watch in 2027)",
       "topic": "entertainment",
       "source": {
         "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
         "published_date": "2026-12-31",
         "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "TRUCE",
+      "clue": "Temporary halt to fighting (Ukraine at New Year)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia",
+        "published_date": "2026-12-31",
+        "title": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TRIAL",
+      "clue": "Hearing of a case in court (Greece and Predator)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+        "published_date": "2026-12-31",
+        "title": "Greek cabinet ministers barred from testifying in Predator spyware trial"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "CRICKET",
+      "clue": "Bat and ball (India's media rights)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31",
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "CARD",
+      "clue": "Referee's coloured warning (Tyrone Mings at Aston Villa)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31",
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "FEUD",
+      "clue": "Long-running quarrel (Kubrick and Full Metal Jacket)",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31",
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer"
       }
     }
   ],
@@ -131,117 +131,117 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
+          "word": "6A",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "1A",
           "guess": "DARTS"
         },
         {
           "word": "2D",
-          "guess": "LETTERS"
+          "guess": "REVIEW"
         },
         {
-          "word": "6D",
+          "word": "7D",
           "guess": "CARD"
         },
         {
-          "word": "5D",
-          "guess": "TARIFFS"
+          "word": "8A",
+          "guess": "FEUD"
+        },
+        {
+          "word": "4D",
+          "guess": "CHECK"
         },
         {
           "word": "3D",
-          "guess": "BEGINS"
+          "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "RATES"
-        },
-        {
-          "word": "1D",
-          "guess": "ECSTASY"
-        },
-        {
-          "word": "8A",
+          "word": "5A",
           "guess": ""
         }
       ],
-      "words_solved": 6,
-      "gave_up": false
+      "words_solved": 5,
+      "gave_up": true
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7A",
+          "word": "1A",
           "guess": "DARTS"
         },
         {
           "word": "2D",
-          "guess": "LETTERS"
+          "guess": "REVIEW"
+        },
+        {
+          "word": "6A",
+          "guess": "CRICKET"
         },
         {
           "word": "8A",
-          "guess": "MUSIC"
+          "guess": "FEUD"
         },
         {
-          "word": "5D",
-          "guess": "TARIFFS"
+          "word": "7D",
+          "guess": "CARD"
+        },
+        {
+          "word": "4D",
+          "guess": ""
         },
         {
           "word": "3D",
-          "guess": "BEGINS"
+          "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "RATES"
-        },
-        {
-          "word": "1D",
-          "guess": "DESPITE"
-        },
-        {
-          "word": "6D",
-          "guess": "CARD"
+          "word": "5A",
+          "guess": ""
         }
       ],
-      "words_solved": 6,
+      "words_solved": 5,
       "gave_up": false
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
+          "word": "1A",
           "guess": "DARTS"
         },
         {
+          "word": "6A",
+          "guess": "CRICKET"
+        },
+        {
           "word": "2D",
-          "guess": "LETTERS"
-        },
-        {
-          "word": "5D",
-          "guess": "TARIFFS"
-        },
-        {
-          "word": "4A",
-          "guess": "RATES"
-        },
-        {
-          "word": "3D",
-          "guess": "DRONES"
-        },
-        {
-          "word": "1D",
-          "guess": "ECSTASY"
-        },
-        {
-          "word": "6D",
-          "guess": "CARD"
+          "guess": "REVIEW"
         },
         {
           "word": "8A",
+          "guess": "FEUD"
+        },
+        {
+          "word": "7D",
+          "guess": "CARD"
+        },
+        {
+          "word": "4D",
+          "guess": "SHOCK"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
-      "words_solved": 7,
+      "words_solved": 5,
       "gave_up": false
     }
   ]

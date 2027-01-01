@@ -2,52 +2,24 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-25",
   "grid": [
-    "T##POINTS",
-    "E#H#####O",
-    "S#O#G#P#U",
-    "TOUCHDOWN",
-    "##S#O#L#D",
-    "#MISSILE#",
-    "##N#T####",
-    "##G######",
+    "ALBUMS#R#",
+    "#E##I##E#",
+    "TAX#D##C#",
+    "#G##FLOOD",
+    "#U##I##R#",
+    "REVIEW#D#",
+    "####L####",
+    "#PANDA###",
     "#########"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 1,
-      "answer": "TEST",
-      "clue": "International cricket match lasting up to five days (Asa Tribe in South Africa)",
-      "topic": "sports",
-      "source": {
-        "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
-        "published_date": "2026-12-25",
-        "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery"
-      }
-    },
-    {
-      "id": "2A",
+      "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 4,
-      "answer": "POINTS",
-      "clue": "Units on the scoreboard (Buffalo vs Denver)",
-      "topic": "sports",
-      "source": {
-        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
-        "published_date": "2026-12-25",
-        "title": "NFL Christmas roundup: Allen lifts Bills past Denver as Bears clinch playoff spot and Seahawks top Rams"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "SOUND",
-      "clue": "What a microphone picks up (Melbourne duo Synergy Trilogy)",
+      "col": 1,
+      "answer": "ALBUMS",
+      "clue": "Collections of songs on separate records (Melbourne duo Synergy Trilogy)",
       "topic": "entertainment",
       "source": {
         "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
@@ -56,73 +28,101 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "LEAGUE",
+      "clue": "Competition with a table of standings (Bristol City)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25",
+        "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MIDFIELD",
+      "clue": "Area between attack and defence (Szoboszlai at Liverpool)",
+      "topic": "sports",
+      "source": {
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "published_date": "2026-12-25",
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield"
+      }
+    },
+    {
       "id": "4D",
       "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "HOUSING",
-      "clue": "Supply of places to live (UK property in 2027)",
-      "topic": "current_affairs",
+      "row": 1,
+      "col": 8,
+      "answer": "RECORD",
+      "clue": "Benchmark for others to beat (Clarence Munyai)",
+      "topic": "sports",
       "source": {
-        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
         "published_date": "2026-12-25",
-        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027"
+        "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28"
       }
     },
     {
-      "id": "5D",
-      "direction": "down",
+      "id": "5A",
+      "direction": "across",
       "row": 3,
+      "col": 1,
+      "answer": "TAX",
+      "clue": "Charge imposed by the state (Italy's wealthy residents)",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+        "published_date": "2026-12-25",
+        "title": "Could an exit tax end Italy’s position as a haven for the super-rich?"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
       "col": 5,
-      "answer": "GHOST",
-      "clue": "Apparition of the dead (Amandaland at Christmas)",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/amandaland-the-ghost-of-christmas-past-review-a-perfectly-curled-ribbon-of-festive-ridiculousness",
-        "published_date": "2026-12-25",
-        "title": "Amandaland: The Ghost of Christmas Past review – a perfectly curled ribbon of festive ridiculousness"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "POLL",
-      "clue": "Measure of public opinion (British attitudes to wearable tech)",
+      "answer": "FLOOD",
+      "clue": "Water overflowing onto dry land (Nepal's recovery)",
       "topic": "current_affairs",
       "source": {
-        "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
         "published_date": "2026-12-25",
-        "title": "Most Britons uncomfortable over use of smart glasses, poll finds"
+        "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 4,
+      "row": 6,
       "col": 1,
-      "answer": "TOUCHDOWN",
-      "clue": "Six-point score in American football (Texans vs Eagles)",
-      "topic": "sports",
+      "answer": "REVIEW",
+      "clue": "Critique (Call the Midwife)",
+      "topic": "entertainment",
       "source": {
-        "url": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
         "published_date": "2026-12-25",
-        "title": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly"
+        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 6,
+      "row": 8,
       "col": 2,
-      "answer": "MISSILE",
-      "clue": "Guided weapon launched at a target (Nato in Finland)",
+      "answer": "PANDA",
+      "clue": "Black-and-white bamboo eater (China's all-white bear)",
       "topic": "current_affairs",
       "source": {
-        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
         "published_date": "2026-12-25",
-        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland"
+        "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood"
       }
     }
   ],
@@ -131,117 +131,117 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "TOUCHDOWN"
-        },
-        {
-          "word": "5D",
-          "guess": "GHOST"
-        },
-        {
-          "word": "6D",
-          "guess": "POLL"
+          "word": "6A",
+          "guess": "FLOOD"
         },
         {
           "word": "8A",
-          "guess": "MISSILE"
-        },
-        {
-          "word": "1D",
-          "guess": "TEST"
-        },
-        {
-          "word": "2A",
-          "guess": "DENVER"
+          "guess": "PANDA"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "MIDFIELD"
+        },
+        {
+          "word": "7A",
+          "guess": "REVIEW"
         },
         {
           "word": "4D",
+          "guess": "RECORD"
+        },
+        {
+          "word": "2D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "5A",
+          "guess": "WAS"
+        },
+        {
+          "word": "1A",
           "guess": ""
         }
       ],
-      "words_solved": 5,
-      "gave_up": true
+      "words_solved": 6,
+      "gave_up": false
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "TOUCHDOWN"
-        },
-        {
-          "word": "5D",
-          "guess": "GHOST"
-        },
-        {
-          "word": "6D",
-          "guess": "POLL"
+          "word": "6A",
+          "guess": "FLOOD"
         },
         {
           "word": "8A",
-          "guess": "MISSILE"
+          "guess": "PANDA"
+        },
+        {
+          "word": "1A",
+          "guess": "ALBUMS"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "MIDFIELD"
         },
         {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "2A",
-          "guess": ""
+          "word": "7A",
+          "guess": "REVIEW"
         },
         {
           "word": "4D",
+          "guess": "RECORD"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
           "guess": ""
         }
       ],
-      "words_solved": 4,
-      "gave_up": true
+      "words_solved": 6,
+      "gave_up": false
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
-          "guess": "TOUCHDOWN"
-        },
-        {
-          "word": "5D",
-          "guess": "GHOST"
-        },
-        {
-          "word": "6D",
-          "guess": "POLL"
+          "word": "6A",
+          "guess": "FLOOD"
         },
         {
           "word": "8A",
-          "guess": "MISSILE"
+          "guess": "PANDA"
         },
         {
-          "word": "4D",
-          "guess": "HOUSING"
+          "word": "5A",
+          "guess": "TAX"
         },
         {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "2A",
-          "guess": ""
+          "word": "7A",
+          "guess": "REVIEW"
         },
         {
           "word": "3D",
+          "guess": "MIDFIELD"
+        },
+        {
+          "word": "4D",
+          "guess": "RECORD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
           "guess": ""
         }
       ],
-      "words_solved": 5,
+      "words_solved": 6,
       "gave_up": false
     }
   ]
